@@ -1,7 +1,7 @@
 export class Product {
-  sku: string;
-  name: string;
-  price: number;
+  private sku: string;
+  public name: string;
+  protected price: number;
 
 
   constructor(sku: string, name: string, price: number) {
@@ -20,4 +20,3 @@ export class Product {
     return this.price;
   }
 }
-

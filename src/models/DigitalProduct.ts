@@ -1,7 +1,7 @@
 import { Product } from "./Product.js";
 
 export class DigitalProduct extends Product {
-  fileSize: number;
+ private fileSize: number;
 
 
   constructor(sku: string, name: string, price: number, fileSize: number) {
