@@ -1,0 +1,9 @@
+import { Product } from "./Product.js";
+export declare class DigitalProduct extends Product {
+    fileSize: number;
+    constructor(sku: string, name: string, price: number, fileSize: number);
+    get formattedFileSize(): string;
+    getPriceWithTax(): number;
+    displayDetails(): string;
+}
+//# sourceMappingURL=DigitalProduct.d.ts.map

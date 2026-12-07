@@ -1,0 +1,27 @@
+import { Product } from "./Product.js";
+
+export class PhysicalProduct extends Product {
+  weight: number;
+
+
+  constructor(sku: string, name: string, price: number, weight: number) {
+    super(sku, name, price);
+    this.weight = weight;
+  }
+
+
+  get formattedWeight(): string {
+    return `${this.weight} kg`;
+  }
+
+
+  getPriceWithTax(): number {
+    return this.price * 1.1; // Adds 10% tax
+  }
+
+
+  displayDetails(): string {
+    return `${super.displayDetails()} | Weight: ${this.formattedWeight}`;
+  }
+}
+
